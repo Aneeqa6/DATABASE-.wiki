@@ -21,3 +21,20 @@ QNO1:-) WRite The Advantages And Disadvantages Of CEntralaized Database System?
 3:-) Static SQL cannot be used
 
 4:-) Cost of heavy equipment
+
+
+QNO2:-) Write The Advantages And Disadvantages Of Distributed DataBase System?
+
+           ADVANTAGES OF DISTRIBUTED DATABASE
+
+1:-) Data can be joined and update from different tables which are located on different machines
+
+2:-) Increase Reliability
+
+3:-) Even if a system fails the integrity of the distributed database is maintained
+
+4:-) A distributed database is secure
+
+5:-) A user does not know where the data is located physically  
+
+
