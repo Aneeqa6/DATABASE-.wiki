@@ -37,4 +37,16 @@ QNO2:-) Write The Advantages And Disadvantages Of Distributed DataBase System?
 
 5:-) A user does not know where the data is located physically  
 
+        
+         DISADVANTAGES OF DISTRIBUTED DATABASE
+
+1:-) Database optimization is difficult in a distributed database
+
+2:-) Cost of hardware and software
+
+3:-) Managing system catalog is a difficult task
+
+4:-) Complex database design
+
+5:-) Network trafic is increased in a distributed database  
 
